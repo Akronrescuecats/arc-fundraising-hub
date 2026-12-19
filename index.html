@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Akron Rescue Cats | Fundraising Hub</title>
 
 <style>
@@ -81,6 +81,7 @@ main {
   cursor: pointer;
   text-decoration: none;
   display: inline-block;
+  transition: background 0.2s;
 }
 
 .button:hover {
@@ -108,7 +109,8 @@ main {
   background: #fffdfa;
 }
 
-.donation-actions .button {
+.donation-actions .button,
+.wishlist-actions .button {
   text-align: center;
   flex: 1 1 180px;
 }
@@ -124,11 +126,13 @@ footer {
     padding: 18px;
   }
 
-  .donation-actions {
+  .donation-actions,
+  .wishlist-actions {
     flex-direction: column;
   }
 
-  .donation-actions .button {
+  .donation-actions .button,
+  .wishlist-actions .button {
     flex: auto;
     width: 100%;
   }
@@ -146,10 +150,13 @@ footer {
 <main>
 
   <p class="intro">
-    One place to support our rescue. Choose a fundraiser below!
+    One place to support our rescue.
+    Explore our fundraisers and ways to give!
   </p>
 
   <section id="home">
+
+    <!-- DONATION MATCH CAMPAIGN -->
 
     <div class="feature donation-match">
       <h2>❤️ Double the Love for Akron Rescue Cats</h2>
@@ -192,6 +199,8 @@ footer {
       </p>
     </div>
 
+    <!-- FOOTBALL SQUARES -->
+
     <div class="feature">
       <h2>🏈 Football Squares</h2>
 
@@ -201,10 +210,95 @@ footer {
 
       <a class="button"
          href="https://football-squares-ochre.vercel.app/"
-         rel="noopener"
+         rel="noopener noreferrer"
          target="_blank">
         View Football Boards ↗
       </a>
+    </div>
+
+    <!-- GENERAL DONATIONS -->
+
+    <div class="feature" id="donate">
+
+      <h2>💛 Make a Donation</h2>
+
+      <p>
+        Every donation helps us provide food, litter,
+        veterinary care, medications and a safe place
+        for the cats and kittens who depend on us.
+        No amount is too small to make a difference.
+      </p>
+
+      <div class="actions donation-actions">
+
+        <a class="button"
+           href="https://www.zeffy.com/en-US/donation-form/general-donations-19"
+           rel="noopener noreferrer"
+           target="_blank">
+          Donate with Zeffy ↗
+        </a>
+
+        <a class="button"
+           href="https://www.paypal.com/ncp/payment/NV6U9563G9T5L"
+           rel="noopener noreferrer"
+           target="_blank">
+          Donate with PayPal ↗
+        </a>
+
+        <a class="button"
+           href="https://account.venmo.com/u/akronrescuecats"
+           rel="noopener noreferrer"
+           target="_blank">
+          Donate with Venmo ↗
+        </a>
+
+      </div>
+
+      <p class="muted">
+        Akron Rescue Cats is a 501(c)(3) nonprofit organization.
+        Donations are tax-deductible to the extent permitted by law.
+      </p>
+
+    </div>
+
+    <!-- WISH LISTS -->
+
+    <div class="feature" id="wishlists">
+
+      <h2>🐾 Shop Our Wish Lists</h2>
+
+      <p>
+        Prefer to donate supplies? Help us keep our rescue
+        stocked with food, litter, cleaning supplies,
+        toys and other everyday essentials by shopping
+        directly from our wish lists.
+      </p>
+
+      <div class="actions wishlist-actions">
+
+        <a class="button"
+           href="https://www.amazon.com/hz/wishlist/ls/WLNTRBX7EDSL"
+           rel="noopener noreferrer"
+           target="_blank">
+          Amazon Wish List ↗
+        </a>
+
+        <a class="button"
+           href="https://www.walmart.com/registry/ER/80da3728-bdf6-40dc-ae48-69a3bebc0c44"
+           rel="noopener noreferrer"
+           target="_blank">
+          Walmart Wish List ↗
+        </a>
+
+        <a class="button"
+           href="https://www.chewy.com/g/akron-rescue-cats-inc_b125616512"
+           rel="noopener noreferrer"
+           target="_blank">
+          Chewy Wish List ↗
+        </a>
+
+      </div>
+
     </div>
 
   </section>
@@ -212,7 +306,9 @@ footer {
 </main>
 
 <footer>
-  Akron Rescue Cats · Thank you for supporting our rescue!
+  Akron Rescue Cats · For every cat a home awaits.
+  <br><br>
+  Thank you for supporting our rescue!
 </footer>
 
 </body>
